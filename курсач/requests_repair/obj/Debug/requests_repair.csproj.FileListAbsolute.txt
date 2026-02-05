@@ -1,0 +1,98 @@
+C:\Users\Student\source\repos\requests_repair\bin\Debug\requests_repair.exe.config
+C:\Users\Student\source\repos\requests_repair\bin\Debug\requests_repair.exe
+C:\Users\Student\source\repos\requests_repair\bin\Debug\requests_repair.pdb
+C:\Users\Student\source\repos\requests_repair\obj\Debug\requests_repair.csproj.AssemblyReference.cache
+C:\Users\Student\source\repos\requests_repair\obj\Debug\requests_repair.Main.resources
+C:\Users\Student\source\repos\requests_repair\obj\Debug\requests_repair.Properties.Resources.resources
+C:\Users\Student\source\repos\requests_repair\obj\Debug\requests_repair.csproj.GenerateResource.cache
+C:\Users\Student\source\repos\requests_repair\obj\Debug\requests_repair.csproj.CoreCompileInputs.cache
+C:\Users\Student\source\repos\requests_repair\obj\Debug\requests_repair.exe
+C:\Users\Student\source\repos\requests_repair\obj\Debug\requests_repair.pdb
+C:\Users\Student\source\repos\requests_repair\obj\Debug\requests_repair.Switch.resources
+C:\Users\Student\source\repos\requests_repair\obj\Debug\requests_repair.Users.resources
+C:\Users\Student\source\repos\requests_repair\obj\Debug\requests_repair.Users_Add.resources
+C:\Users\Student\source\repos\requests_repair\obj\Debug\requests_repair.Users_Edit.resources
+C:\Users\Student\source\repos\requests_repair\obj\Debug\requests_repair.Suppliers.resources
+C:\Users\Student\source\repos\requests_repair\obj\Debug\requests_repair.Suppliers_Add.resources
+C:\Users\Student\source\repos\requests_repair\obj\Debug\requests_repair.Suppliers_Edit.resources
+C:\Users\fusto\Desktop\requests_repair\obj\Debug\requests_repair.csproj.AssemblyReference.cache
+C:\Users\fusto\Desktop\requests_repair\obj\Debug\requests_repair.Main.resources
+C:\Users\fusto\Desktop\requests_repair\obj\Debug\requests_repair.Properties.Resources.resources
+C:\Users\fusto\Desktop\requests_repair\obj\Debug\requests_repair.Suppliers.resources
+C:\Users\fusto\Desktop\requests_repair\obj\Debug\requests_repair.Suppliers_Add.resources
+C:\Users\fusto\Desktop\requests_repair\obj\Debug\requests_repair.Suppliers_Edit.resources
+C:\Users\fusto\Desktop\requests_repair\obj\Debug\requests_repair.Switch.resources
+C:\Users\fusto\Desktop\requests_repair\obj\Debug\requests_repair.Users.resources
+C:\Users\fusto\Desktop\requests_repair\obj\Debug\requests_repair.Users_Add.resources
+C:\Users\fusto\Desktop\requests_repair\obj\Debug\requests_repair.Users_Edit.resources
+C:\Users\fusto\Desktop\requests_repair\obj\Debug\requests_repair.csproj.GenerateResource.cache
+C:\Users\fusto\Desktop\requests_repair\obj\Debug\requests_repair.csproj.CoreCompileInputs.cache
+C:\Users\fusto\Desktop\requests_repair\obj\Debug\requests_repair.exe
+C:\Users\fusto\Desktop\requests_repair\obj\Debug\requests_repair.pdb
+C:\Users\fusto\Desktop\requests_repair\bin\Debug\requests_repair.exe.config
+C:\Users\fusto\Desktop\requests_repair\bin\Debug\requests_repair.exe
+C:\Users\fusto\Desktop\requests_repair\bin\Debug\requests_repair.pdb
+C:\Users\fusto\Desktop\requests_repair\obj\Debug\requests_repair.Requests.resources
+C:\Users\fusto\Desktop\requests_repair\obj\Debug\requests_repair.Requests_Add.resources
+C:\Users\fusto\Desktop\requests_repair\obj\Debug\requests_repair.Requests_Edit.resources
+C:\Users\fusto\Desktop\requests_repair\obj\Debug\requests_repair.Reports.resources
+C:\Users\fusto\Desktop\requests_repair\obj\Debug\requests_repair.Reports_Add.resources
+C:\Users\fusto\Desktop\requests_repair\obj\Debug\requests_repair.Reports_Editcs.resources
+C:\Users\fusto\Desktop\requests_repair\obj\Debug\requests_repair.Clients.resources
+C:\Users\fusto\Desktop\requests_repair\obj\Debug\requests_repair.Clients_Add.resources
+C:\Users\fusto\Desktop\requests_repair\obj\Debug\requests_repair.Clients_Edit.resources
+C:\Users\fusto\Desktop\requests_repair\obj\Debug\requests_repair.Stats.resources
+C:\Users\Дом\Desktop\requests_repair\bin\Debug\requests_repair.exe.config
+C:\Users\Дом\Desktop\requests_repair\bin\Debug\requests_repair.exe
+C:\Users\Дом\Desktop\requests_repair\bin\Debug\requests_repair.pdb
+C:\Users\Дом\Desktop\requests_repair\obj\Debug\requests_repair.csproj.AssemblyReference.cache
+C:\Users\Дом\Desktop\requests_repair\obj\Debug\requests_repair.Clients.resources
+C:\Users\Дом\Desktop\requests_repair\obj\Debug\requests_repair.Clients_Add.resources
+C:\Users\Дом\Desktop\requests_repair\obj\Debug\requests_repair.Clients_Edit.resources
+C:\Users\Дом\Desktop\requests_repair\obj\Debug\requests_repair.Main.resources
+C:\Users\Дом\Desktop\requests_repair\obj\Debug\requests_repair.Properties.Resources.resources
+C:\Users\Дом\Desktop\requests_repair\obj\Debug\requests_repair.Reports.resources
+C:\Users\Дом\Desktop\requests_repair\obj\Debug\requests_repair.Reports_Add.resources
+C:\Users\Дом\Desktop\requests_repair\obj\Debug\requests_repair.Reports_Editcs.resources
+C:\Users\Дом\Desktop\requests_repair\obj\Debug\requests_repair.Requests.resources
+C:\Users\Дом\Desktop\requests_repair\obj\Debug\requests_repair.Requests_Add.resources
+C:\Users\Дом\Desktop\requests_repair\obj\Debug\requests_repair.Requests_Edit.resources
+C:\Users\Дом\Desktop\requests_repair\obj\Debug\requests_repair.Stats.resources
+C:\Users\Дом\Desktop\requests_repair\obj\Debug\requests_repair.Suppliers.resources
+C:\Users\Дом\Desktop\requests_repair\obj\Debug\requests_repair.Suppliers_Add.resources
+C:\Users\Дом\Desktop\requests_repair\obj\Debug\requests_repair.Suppliers_Edit.resources
+C:\Users\Дом\Desktop\requests_repair\obj\Debug\requests_repair.Switch.resources
+C:\Users\Дом\Desktop\requests_repair\obj\Debug\requests_repair.Users.resources
+C:\Users\Дом\Desktop\requests_repair\obj\Debug\requests_repair.Users_Add.resources
+C:\Users\Дом\Desktop\requests_repair\obj\Debug\requests_repair.Users_Edit.resources
+C:\Users\Дом\Desktop\requests_repair\obj\Debug\requests_repair.csproj.GenerateResource.cache
+C:\Users\Дом\Desktop\requests_repair\obj\Debug\requests_repair.csproj.CoreCompileInputs.cache
+C:\Users\Дом\Desktop\requests_repair\obj\Debug\requests_repair.exe
+C:\Users\Дом\Desktop\requests_repair\obj\Debug\requests_repair.pdb
+C:\Users\Дом\Desktop\Производственная практика 01.01\requests_repair\bin\Debug\requests_repair.exe.config
+C:\Users\Дом\Desktop\Производственная практика 01.01\requests_repair\bin\Debug\requests_repair.exe
+C:\Users\Дом\Desktop\Производственная практика 01.01\requests_repair\bin\Debug\requests_repair.pdb
+C:\Users\Дом\Desktop\Производственная практика 01.01\requests_repair\obj\Debug\requests_repair.csproj.AssemblyReference.cache
+C:\Users\Дом\Desktop\Производственная практика 01.01\requests_repair\obj\Debug\requests_repair.Clients.resources
+C:\Users\Дом\Desktop\Производственная практика 01.01\requests_repair\obj\Debug\requests_repair.Clients_Add.resources
+C:\Users\Дом\Desktop\Производственная практика 01.01\requests_repair\obj\Debug\requests_repair.Clients_Edit.resources
+C:\Users\Дом\Desktop\Производственная практика 01.01\requests_repair\obj\Debug\requests_repair.Main.resources
+C:\Users\Дом\Desktop\Производственная практика 01.01\requests_repair\obj\Debug\requests_repair.Properties.Resources.resources
+C:\Users\Дом\Desktop\Производственная практика 01.01\requests_repair\obj\Debug\requests_repair.Reports.resources
+C:\Users\Дом\Desktop\Производственная практика 01.01\requests_repair\obj\Debug\requests_repair.Reports_Add.resources
+C:\Users\Дом\Desktop\Производственная практика 01.01\requests_repair\obj\Debug\requests_repair.Reports_Editcs.resources
+C:\Users\Дом\Desktop\Производственная практика 01.01\requests_repair\obj\Debug\requests_repair.Requests.resources
+C:\Users\Дом\Desktop\Производственная практика 01.01\requests_repair\obj\Debug\requests_repair.Requests_Add.resources
+C:\Users\Дом\Desktop\Производственная практика 01.01\requests_repair\obj\Debug\requests_repair.Requests_Edit.resources
+C:\Users\Дом\Desktop\Производственная практика 01.01\requests_repair\obj\Debug\requests_repair.Stats.resources
+C:\Users\Дом\Desktop\Производственная практика 01.01\requests_repair\obj\Debug\requests_repair.Suppliers.resources
+C:\Users\Дом\Desktop\Производственная практика 01.01\requests_repair\obj\Debug\requests_repair.Suppliers_Add.resources
+C:\Users\Дом\Desktop\Производственная практика 01.01\requests_repair\obj\Debug\requests_repair.Suppliers_Edit.resources
+C:\Users\Дом\Desktop\Производственная практика 01.01\requests_repair\obj\Debug\requests_repair.Switch.resources
+C:\Users\Дом\Desktop\Производственная практика 01.01\requests_repair\obj\Debug\requests_repair.Users.resources
+C:\Users\Дом\Desktop\Производственная практика 01.01\requests_repair\obj\Debug\requests_repair.Users_Add.resources
+C:\Users\Дом\Desktop\Производственная практика 01.01\requests_repair\obj\Debug\requests_repair.Users_Edit.resources
+C:\Users\Дом\Desktop\Производственная практика 01.01\requests_repair\obj\Debug\requests_repair.csproj.GenerateResource.cache
+C:\Users\Дом\Desktop\Производственная практика 01.01\requests_repair\obj\Debug\requests_repair.csproj.CoreCompileInputs.cache
+C:\Users\Дом\Desktop\Производственная практика 01.01\requests_repair\obj\Debug\requests_repair.exe
+C:\Users\Дом\Desktop\Производственная практика 01.01\requests_repair\obj\Debug\requests_repair.pdb

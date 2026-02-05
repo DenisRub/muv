@@ -1,0 +1,140 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Student\\Desktop\\WikiApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9123E5C0-C539-4273-854C-03A8D1D8914A}|WikiApp\\WikiApp.csproj|c:\\users\\student\\desktop\\wikiapp\\wikiapp\\data\\databasehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9123E5C0-C539-4273-854C-03A8D1D8914A}|WikiApp\\WikiApp.csproj|solutionrelative:wikiapp\\data\\databasehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9123E5C0-C539-4273-854C-03A8D1D8914A}|WikiApp\\WikiApp.csproj|c:\\users\\student\\desktop\\wikiapp\\wikiapp\\forms\\usereditform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9123E5C0-C539-4273-854C-03A8D1D8914A}|WikiApp\\WikiApp.csproj|solutionrelative:wikiapp\\forms\\usereditform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9123E5C0-C539-4273-854C-03A8D1D8914A}|WikiApp\\WikiApp.csproj|c:\\users\\student\\desktop\\wikiapp\\wikiapp\\forms\\usersform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9123E5C0-C539-4273-854C-03A8D1D8914A}|WikiApp\\WikiApp.csproj|solutionrelative:wikiapp\\forms\\usersform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9123E5C0-C539-4273-854C-03A8D1D8914A}|WikiApp\\WikiApp.csproj|c:\\users\\student\\desktop\\wikiapp\\wikiapp\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9123E5C0-C539-4273-854C-03A8D1D8914A}|WikiApp\\WikiApp.csproj|solutionrelative:wikiapp\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9123E5C0-C539-4273-854C-03A8D1D8914A}|WikiApp\\WikiApp.csproj|c:\\users\\student\\desktop\\wikiapp\\wikiapp\\forms\\usereditform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9123E5C0-C539-4273-854C-03A8D1D8914A}|WikiApp\\WikiApp.csproj|solutionrelative:wikiapp\\forms\\usereditform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 54,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UsersForm.cs",
+              "DocumentMoniker": "C:\\Users\\Student\\Desktop\\WikiApp\\WikiApp\\Forms\\UsersForm.cs",
+              "RelativeDocumentMoniker": "WikiApp\\Forms\\UsersForm.cs",
+              "ToolTip": "C:\\Users\\Student\\Desktop\\WikiApp\\WikiApp\\Forms\\UsersForm.cs",
+              "RelativeToolTip": "WikiApp\\Forms\\UsersForm.cs",
+              "ViewState": "AQIAAJIAAAAAAAAAAAD4v60AAAA0AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T11:33:30.468Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DatabaseHelper.cs",
+              "DocumentMoniker": "C:\\Users\\Student\\Desktop\\WikiApp\\WikiApp\\Data\\DatabaseHelper.cs",
+              "RelativeDocumentMoniker": "WikiApp\\Data\\DatabaseHelper.cs",
+              "ToolTip": "C:\\Users\\Student\\Desktop\\WikiApp\\WikiApp\\Data\\DatabaseHelper.cs",
+              "RelativeToolTip": "WikiApp\\Data\\DatabaseHelper.cs",
+              "ViewState": "AQIAAFQAAAAAAAAAAAAUwIAAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T11:15:57.813Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\Student\\Desktop\\WikiApp\\WikiApp\\Models\\User.cs",
+              "RelativeDocumentMoniker": "WikiApp\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\Student\\Desktop\\WikiApp\\WikiApp\\Models\\User.cs",
+              "RelativeToolTip": "WikiApp\\Models\\User.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAZAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T11:11:01.726Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UserEditForm.cs",
+              "DocumentMoniker": "C:\\Users\\Student\\Desktop\\WikiApp\\WikiApp\\Forms\\UserEditForm.cs",
+              "RelativeDocumentMoniker": "WikiApp\\Forms\\UserEditForm.cs",
+              "ToolTip": "C:\\Users\\Student\\Desktop\\WikiApp\\WikiApp\\Forms\\UserEditForm.cs",
+              "RelativeToolTip": "WikiApp\\Forms\\UserEditForm.cs",
+              "ViewState": "AQIAAGkAAAAAAAAAAAAWwHwAAAAwAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T11:09:00.996Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UserEditForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\Student\\Desktop\\WikiApp\\WikiApp\\Forms\\UserEditForm.cs",
+              "RelativeDocumentMoniker": "WikiApp\\Forms\\UserEditForm.cs",
+              "ToolTip": "C:\\Users\\Student\\Desktop\\WikiApp\\WikiApp\\Forms\\UserEditForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "WikiApp\\Forms\\UserEditForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T11:08:55.441Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 135,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

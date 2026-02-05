@@ -1,0 +1,306 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Student\\Desktop\\Otdel_cadrov\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B76189D3-A442-4326-841D-3AC5467FEE73}|Otdel_cadrov\\Otdel_cadrov.csproj|C:\\Users\\Student\\Desktop\\Otdel_cadrov\\otdel_cadrov\\passportae.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B76189D3-A442-4326-841D-3AC5467FEE73}|Otdel_cadrov\\Otdel_cadrov.csproj|solutionrelative:otdel_cadrov\\passportae.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B76189D3-A442-4326-841D-3AC5467FEE73}|Otdel_cadrov\\Otdel_cadrov.csproj|C:\\Users\\Student\\Desktop\\Otdel_cadrov\\otdel_cadrov\\usersae.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B76189D3-A442-4326-841D-3AC5467FEE73}|Otdel_cadrov\\Otdel_cadrov.csproj|solutionrelative:otdel_cadrov\\usersae.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B76189D3-A442-4326-841D-3AC5467FEE73}|Otdel_cadrov\\Otdel_cadrov.csproj|C:\\Users\\Student\\Desktop\\Otdel_cadrov\\otdel_cadrov\\workae.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B76189D3-A442-4326-841D-3AC5467FEE73}|Otdel_cadrov\\Otdel_cadrov.csproj|solutionrelative:otdel_cadrov\\workae.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B76189D3-A442-4326-841D-3AC5467FEE73}|Otdel_cadrov\\Otdel_cadrov.csproj|C:\\Users\\Student\\Desktop\\Otdel_cadrov\\otdel_cadrov\\workae.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B76189D3-A442-4326-841D-3AC5467FEE73}|Otdel_cadrov\\Otdel_cadrov.csproj|solutionrelative:otdel_cadrov\\workae.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B76189D3-A442-4326-841D-3AC5467FEE73}|Otdel_cadrov\\Otdel_cadrov.csproj|c:\\users\\student\\desktop\\otdel_cadrov\\otdel_cadrov\\employees.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B76189D3-A442-4326-841D-3AC5467FEE73}|Otdel_cadrov\\Otdel_cadrov.csproj|solutionrelative:otdel_cadrov\\employees.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B76189D3-A442-4326-841D-3AC5467FEE73}|Otdel_cadrov\\Otdel_cadrov.csproj|C:\\Users\\Student\\Desktop\\Otdel_cadrov\\otdel_cadrov\\employees.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B76189D3-A442-4326-841D-3AC5467FEE73}|Otdel_cadrov\\Otdel_cadrov.csproj|solutionrelative:otdel_cadrov\\employees.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B76189D3-A442-4326-841D-3AC5467FEE73}|Otdel_cadrov\\Otdel_cadrov.csproj|C:\\Users\\Student\\Desktop\\Otdel_cadrov\\otdel_cadrov\\usersae.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B76189D3-A442-4326-841D-3AC5467FEE73}|Otdel_cadrov\\Otdel_cadrov.csproj|solutionrelative:otdel_cadrov\\usersae.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B76189D3-A442-4326-841D-3AC5467FEE73}|Otdel_cadrov\\Otdel_cadrov.csproj|C:\\Users\\Student\\Desktop\\Otdel_cadrov\\otdel_cadrov\\passportae.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B76189D3-A442-4326-841D-3AC5467FEE73}|Otdel_cadrov\\Otdel_cadrov.csproj|solutionrelative:otdel_cadrov\\passportae.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B76189D3-A442-4326-841D-3AC5467FEE73}|Otdel_cadrov\\Otdel_cadrov.csproj|C:\\Users\\Student\\Desktop\\Otdel_cadrov\\otdel_cadrov\\educationae.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B76189D3-A442-4326-841D-3AC5467FEE73}|Otdel_cadrov\\Otdel_cadrov.csproj|solutionrelative:otdel_cadrov\\educationae.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B76189D3-A442-4326-841D-3AC5467FEE73}|Otdel_cadrov\\Otdel_cadrov.csproj|C:\\Users\\Student\\Desktop\\Otdel_cadrov\\otdel_cadrov\\educationae.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B76189D3-A442-4326-841D-3AC5467FEE73}|Otdel_cadrov\\Otdel_cadrov.csproj|solutionrelative:otdel_cadrov\\educationae.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B76189D3-A442-4326-841D-3AC5467FEE73}|Otdel_cadrov\\Otdel_cadrov.csproj|C:\\Users\\Student\\Desktop\\Otdel_cadrov\\otdel_cadrov\\employeesae.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B76189D3-A442-4326-841D-3AC5467FEE73}|Otdel_cadrov\\Otdel_cadrov.csproj|solutionrelative:otdel_cadrov\\employeesae.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B76189D3-A442-4326-841D-3AC5467FEE73}|Otdel_cadrov\\Otdel_cadrov.csproj|C:\\Users\\Student\\Desktop\\Otdel_cadrov\\otdel_cadrov\\employeesae.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B76189D3-A442-4326-841D-3AC5467FEE73}|Otdel_cadrov\\Otdel_cadrov.csproj|solutionrelative:otdel_cadrov\\employeesae.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B76189D3-A442-4326-841D-3AC5467FEE73}|Otdel_cadrov\\Otdel_cadrov.csproj|C:\\Users\\Student\\Desktop\\Otdel_cadrov\\otdel_cadrov\\education.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B76189D3-A442-4326-841D-3AC5467FEE73}|Otdel_cadrov\\Otdel_cadrov.csproj|solutionrelative:otdel_cadrov\\education.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B76189D3-A442-4326-841D-3AC5467FEE73}|Otdel_cadrov\\Otdel_cadrov.csproj|C:\\Users\\Student\\Desktop\\Otdel_cadrov\\otdel_cadrov\\education.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B76189D3-A442-4326-841D-3AC5467FEE73}|Otdel_cadrov\\Otdel_cadrov.csproj|solutionrelative:otdel_cadrov\\education.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B76189D3-A442-4326-841D-3AC5467FEE73}|Otdel_cadrov\\Otdel_cadrov.csproj|C:\\Users\\Student\\Desktop\\Otdel_cadrov\\otdel_cadrov\\main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B76189D3-A442-4326-841D-3AC5467FEE73}|Otdel_cadrov\\Otdel_cadrov.csproj|solutionrelative:otdel_cadrov\\main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B76189D3-A442-4326-841D-3AC5467FEE73}|Otdel_cadrov\\Otdel_cadrov.csproj|C:\\Users\\Student\\Desktop\\Otdel_cadrov\\otdel_cadrov\\main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B76189D3-A442-4326-841D-3AC5467FEE73}|Otdel_cadrov\\Otdel_cadrov.csproj|solutionrelative:otdel_cadrov\\main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 286,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "WorkAE.cs",
+              "DocumentMoniker": "C:\\Users\\Student\\Desktop\\Otdel_cadrov\\Otdel_cadrov\\WorkAE.cs",
+              "RelativeDocumentMoniker": "Otdel_cadrov\\WorkAE.cs",
+              "ToolTip": "C:\\Users\\Student\\Desktop\\Otdel_cadrov\\Otdel_cadrov\\WorkAE.cs",
+              "RelativeToolTip": "Otdel_cadrov\\WorkAE.cs",
+              "ViewState": "AQIAACQAAAAAAAAAAAAkwEsAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-03T14:21:14.794Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "WorkAE.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\Student\\Desktop\\Otdel_cadrov\\Otdel_cadrov\\WorkAE.cs",
+              "RelativeDocumentMoniker": "Otdel_cadrov\\WorkAE.cs",
+              "ToolTip": "C:\\Users\\Student\\Desktop\\Otdel_cadrov\\Otdel_cadrov\\WorkAE.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "Otdel_cadrov\\WorkAE.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-03T14:21:13.49Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UsersAE.cs",
+              "DocumentMoniker": "C:\\Users\\Student\\Desktop\\Otdel_cadrov\\Otdel_cadrov\\UsersAE.cs",
+              "RelativeDocumentMoniker": "Otdel_cadrov\\UsersAE.cs",
+              "ToolTip": "C:\\Users\\Student\\Desktop\\Otdel_cadrov\\Otdel_cadrov\\UsersAE.cs",
+              "RelativeToolTip": "Otdel_cadrov\\UsersAE.cs",
+              "ViewState": "AQIAABkAAAAAAAAAAAD4v0EAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-03T14:21:09.56Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UsersAE.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\Student\\Desktop\\Otdel_cadrov\\Otdel_cadrov\\UsersAE.cs",
+              "RelativeDocumentMoniker": "Otdel_cadrov\\UsersAE.cs",
+              "ToolTip": "C:\\Users\\Student\\Desktop\\Otdel_cadrov\\Otdel_cadrov\\UsersAE.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "Otdel_cadrov\\UsersAE.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-03T14:21:08.091Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "PassportAE.cs",
+              "DocumentMoniker": "C:\\Users\\Student\\Desktop\\Otdel_cadrov\\Otdel_cadrov\\PassportAE.cs",
+              "RelativeDocumentMoniker": "Otdel_cadrov\\PassportAE.cs",
+              "ToolTip": "C:\\Users\\Student\\Desktop\\Otdel_cadrov\\Otdel_cadrov\\PassportAE.cs",
+              "RelativeToolTip": "Otdel_cadrov\\PassportAE.cs",
+              "ViewState": "AQIAABQAAAAAAAAAAAAtwEsAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-03T14:21:01.335Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PassportAE.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\Student\\Desktop\\Otdel_cadrov\\Otdel_cadrov\\PassportAE.cs",
+              "RelativeDocumentMoniker": "Otdel_cadrov\\PassportAE.cs",
+              "ToolTip": "C:\\Users\\Student\\Desktop\\Otdel_cadrov\\Otdel_cadrov\\PassportAE.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "Otdel_cadrov\\PassportAE.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-03T14:20:54.15Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Employees.cs",
+              "DocumentMoniker": "C:\\Users\\Student\\Desktop\\Otdel_cadrov\\Otdel_cadrov\\Employees.cs",
+              "RelativeDocumentMoniker": "Otdel_cadrov\\Employees.cs",
+              "ToolTip": "C:\\Users\\Student\\Desktop\\Otdel_cadrov\\Otdel_cadrov\\Employees.cs",
+              "RelativeToolTip": "Otdel_cadrov\\Employees.cs",
+              "ViewState": "AQIAABsAAAAAAAAAAAAowBkAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-02T15:03:01.522Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Employees.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\Student\\Desktop\\Otdel_cadrov\\Otdel_cadrov\\Employees.cs",
+              "RelativeDocumentMoniker": "Otdel_cadrov\\Employees.cs",
+              "ToolTip": "E:\\\u0443\u043F \u0438\u0432\u0430\u043D\u043E\u0432\\\u043F\u0440\u043E\u0435\u043A\u0442 \u0421\u0442\u0430\u0440\u0430\u044F \u0443\u043F\\Otdel_cadrov\\Otdel_cadrov\\Employees.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-02T14:30:10.621Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "EmployeesAE.cs",
+              "DocumentMoniker": "C:\\Users\\Student\\Desktop\\Otdel_cadrov\\Otdel_cadrov\\EmployeesAE.cs",
+              "RelativeDocumentMoniker": "Otdel_cadrov\\EmployeesAE.cs",
+              "ToolTip": "C:\\Users\\Student\\Desktop\\Otdel_cadrov\\Otdel_cadrov\\EmployeesAE.cs",
+              "RelativeToolTip": "Otdel_cadrov\\EmployeesAE.cs",
+              "ViewState": "AQIAAA0AAAAAAAAAAAAgwCEAAAAdAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-02T14:20:30.185Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "EmployeesAE.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\Student\\Desktop\\Otdel_cadrov\\Otdel_cadrov\\EmployeesAE.cs",
+              "RelativeDocumentMoniker": "Otdel_cadrov\\EmployeesAE.cs",
+              "ToolTip": "E:\\\u0443\u043F \u0438\u0432\u0430\u043D\u043E\u0432\\\u043F\u0440\u043E\u0435\u043A\u0442 \u0421\u0442\u0430\u0440\u0430\u044F \u0443\u043F\\Otdel_cadrov\\Otdel_cadrov\\EmployeesAE.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-02T14:20:27.273Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "EducationAE.cs",
+              "DocumentMoniker": "C:\\Users\\Student\\Desktop\\Otdel_cadrov\\Otdel_cadrov\\EducationAE.cs",
+              "RelativeDocumentMoniker": "Otdel_cadrov\\EducationAE.cs",
+              "ToolTip": "C:\\Users\\Student\\Desktop\\Otdel_cadrov\\Otdel_cadrov\\EducationAE.cs",
+              "RelativeToolTip": "Otdel_cadrov\\EducationAE.cs",
+              "ViewState": "AQIAAA4AAAAAAAAAAAAvwEgAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-12T17:14:31.171Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Education.cs",
+              "DocumentMoniker": "C:\\Users\\Student\\Desktop\\Otdel_cadrov\\Otdel_cadrov\\Education.cs",
+              "RelativeDocumentMoniker": "Otdel_cadrov\\Education.cs",
+              "ToolTip": "C:\\Users\\Student\\Desktop\\Otdel_cadrov\\Otdel_cadrov\\Education.cs",
+              "RelativeToolTip": "Otdel_cadrov\\Education.cs",
+              "ViewState": "AQIAABQAAAAAAAAAAAAswCkAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-12T17:14:16.751Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Main.cs",
+              "DocumentMoniker": "C:\\Users\\Student\\Desktop\\Otdel_cadrov\\Otdel_cadrov\\Main.cs",
+              "RelativeDocumentMoniker": "Otdel_cadrov\\Main.cs",
+              "ToolTip": "C:\\Users\\Student\\Desktop\\Otdel_cadrov\\Otdel_cadrov\\Main.cs",
+              "RelativeToolTip": "Otdel_cadrov\\Main.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-12T17:13:48.195Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Main.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\Student\\Desktop\\Otdel_cadrov\\Otdel_cadrov\\Main.cs",
+              "RelativeDocumentMoniker": "Otdel_cadrov\\Main.cs",
+              "ToolTip": "E:\\\u0443\u043F \u0438\u0432\u0430\u043D\u043E\u0432\\\u043F\u0440\u043E\u0435\u043A\u0442 \u0421\u0442\u0430\u0440\u0430\u044F \u0443\u043F\\Otdel_cadrov\\Otdel_cadrov\\Main.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-12T17:13:46.273Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "EducationAE.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\Student\\Desktop\\Otdel_cadrov\\Otdel_cadrov\\EducationAE.cs",
+              "RelativeDocumentMoniker": "Otdel_cadrov\\EducationAE.cs",
+              "ToolTip": "E:\\\u0443\u043F \u0438\u0432\u0430\u043D\u043E\u0432\\\u043F\u0440\u043E\u0435\u043A\u0442 \u0421\u0442\u0430\u0440\u0430\u044F \u0443\u043F\\Otdel_cadrov\\Otdel_cadrov\\EducationAE.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-12T17:13:30.713Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Education.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\Student\\Desktop\\Otdel_cadrov\\Otdel_cadrov\\Education.cs",
+              "RelativeDocumentMoniker": "Otdel_cadrov\\Education.cs",
+              "ToolTip": "E:\\\u0443\u043F \u0438\u0432\u0430\u043D\u043E\u0432\\\u043F\u0440\u043E\u0435\u043A\u0442 \u0421\u0442\u0430\u0440\u0430\u044F \u0443\u043F\\Otdel_cadrov\\Otdel_cadrov\\Education.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-12T17:13:16.313Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 135,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

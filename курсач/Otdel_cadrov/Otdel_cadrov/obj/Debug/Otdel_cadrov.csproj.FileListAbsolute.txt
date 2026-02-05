@@ -1,0 +1,106 @@
+C:\Users\vvs11\OneDrive\Рабочий стол\Otdel_cadrov\Otdel_cadrov\bin\Debug\Otdel_cadrov.exe.config
+C:\Users\vvs11\OneDrive\Рабочий стол\Otdel_cadrov\Otdel_cadrov\bin\Debug\Otdel_cadrov.exe
+C:\Users\vvs11\OneDrive\Рабочий стол\Otdel_cadrov\Otdel_cadrov\bin\Debug\Otdel_cadrov.pdb
+C:\Users\vvs11\OneDrive\Рабочий стол\Otdel_cadrov\Otdel_cadrov\obj\Debug\Otdel_cadrov.csproj.AssemblyReference.cache
+C:\Users\vvs11\OneDrive\Рабочий стол\Otdel_cadrov\Otdel_cadrov\obj\Debug\Otdel_cadrov.Education.resources
+C:\Users\vvs11\OneDrive\Рабочий стол\Otdel_cadrov\Otdel_cadrov\obj\Debug\Otdel_cadrov.Employees.resources
+C:\Users\vvs11\OneDrive\Рабочий стол\Otdel_cadrov\Otdel_cadrov\obj\Debug\Otdel_cadrov.Main.resources
+C:\Users\vvs11\OneDrive\Рабочий стол\Otdel_cadrov\Otdel_cadrov\obj\Debug\Otdel_cadrov.Passport.resources
+C:\Users\vvs11\OneDrive\Рабочий стол\Otdel_cadrov\Otdel_cadrov\obj\Debug\Otdel_cadrov.Properties.Resources.resources
+C:\Users\vvs11\OneDrive\Рабочий стол\Otdel_cadrov\Otdel_cadrov\obj\Debug\Otdel_cadrov.Work.resources
+C:\Users\vvs11\OneDrive\Рабочий стол\Otdel_cadrov\Otdel_cadrov\obj\Debug\Otdel_cadrov.csproj.GenerateResource.cache
+C:\Users\vvs11\OneDrive\Рабочий стол\Otdel_cadrov\Otdel_cadrov\obj\Debug\Otdel_cadrov.csproj.CoreCompileInputs.cache
+C:\Users\vvs11\OneDrive\Рабочий стол\Otdel_cadrov\Otdel_cadrov\obj\Debug\Otdel_cadrov.exe
+C:\Users\vvs11\OneDrive\Рабочий стол\Otdel_cadrov\Otdel_cadrov\obj\Debug\Otdel_cadrov.pdb
+C:\Users\vvs11\OneDrive\Рабочий стол\Otdel_cadrov\Otdel_cadrov\obj\Debug\Otdel_cadrov.EducationAE.resources
+C:\Users\vvs11\OneDrive\Рабочий стол\Otdel_cadrov\Otdel_cadrov\obj\Debug\Otdel_cadrov.EmployeesAE.resources
+C:\Users\vvs11\OneDrive\Рабочий стол\Otdel_cadrov\Otdel_cadrov\obj\Debug\Otdel_cadrov.PassportAE.resources
+C:\Users\vvs11\OneDrive\Рабочий стол\Otdel_cadrov\Otdel_cadrov\obj\Debug\Otdel_cadrov.WorkAE.resources
+G:\уп иванов\Otdel_cadrov\Otdel_cadrov\bin\Debug\Otdel_cadrov.exe.config
+G:\уп иванов\Otdel_cadrov\Otdel_cadrov\bin\Debug\Otdel_cadrov.exe
+G:\уп иванов\Otdel_cadrov\Otdel_cadrov\bin\Debug\Otdel_cadrov.pdb
+G:\уп иванов\Otdel_cadrov\Otdel_cadrov\obj\Debug\Otdel_cadrov.csproj.AssemblyReference.cache
+G:\уп иванов\Otdel_cadrov\Otdel_cadrov\obj\Debug\Otdel_cadrov.Education.resources
+G:\уп иванов\Otdel_cadrov\Otdel_cadrov\obj\Debug\Otdel_cadrov.EducationAE.resources
+G:\уп иванов\Otdel_cadrov\Otdel_cadrov\obj\Debug\Otdel_cadrov.Employees.resources
+G:\уп иванов\Otdel_cadrov\Otdel_cadrov\obj\Debug\Otdel_cadrov.EmployeesAE.resources
+G:\уп иванов\Otdel_cadrov\Otdel_cadrov\obj\Debug\Otdel_cadrov.Main.resources
+G:\уп иванов\Otdel_cadrov\Otdel_cadrov\obj\Debug\Otdel_cadrov.Passport.resources
+G:\уп иванов\Otdel_cadrov\Otdel_cadrov\obj\Debug\Otdel_cadrov.PassportAE.resources
+G:\уп иванов\Otdel_cadrov\Otdel_cadrov\obj\Debug\Otdel_cadrov.Properties.Resources.resources
+G:\уп иванов\Otdel_cadrov\Otdel_cadrov\obj\Debug\Otdel_cadrov.Work.resources
+G:\уп иванов\Otdel_cadrov\Otdel_cadrov\obj\Debug\Otdel_cadrov.WorkAE.resources
+G:\уп иванов\Otdel_cadrov\Otdel_cadrov\obj\Debug\Otdel_cadrov.csproj.GenerateResource.cache
+G:\уп иванов\Otdel_cadrov\Otdel_cadrov\obj\Debug\Otdel_cadrov.csproj.CoreCompileInputs.cache
+G:\уп иванов\Otdel_cadrov\Otdel_cadrov\obj\Debug\Otdel_cadrov.exe
+G:\уп иванов\Otdel_cadrov\Otdel_cadrov\obj\Debug\Otdel_cadrov.pdb
+E:\уп иванов\Otdel_cadrov\Otdel_cadrov\bin\Debug\Otdel_cadrov.exe.config
+E:\уп иванов\Otdel_cadrov\Otdel_cadrov\bin\Debug\Otdel_cadrov.exe
+E:\уп иванов\Otdel_cadrov\Otdel_cadrov\bin\Debug\Otdel_cadrov.pdb
+E:\уп иванов\Otdel_cadrov\Otdel_cadrov\obj\Debug\Otdel_cadrov.csproj.AssemblyReference.cache
+E:\уп иванов\Otdel_cadrov\Otdel_cadrov\obj\Debug\Otdel_cadrov.Autorise.resources
+E:\уп иванов\Otdel_cadrov\Otdel_cadrov\obj\Debug\Otdel_cadrov.Education.resources
+E:\уп иванов\Otdel_cadrov\Otdel_cadrov\obj\Debug\Otdel_cadrov.EducationAE.resources
+E:\уп иванов\Otdel_cadrov\Otdel_cadrov\obj\Debug\Otdel_cadrov.Employees.resources
+E:\уп иванов\Otdel_cadrov\Otdel_cadrov\obj\Debug\Otdel_cadrov.EmployeesAE.resources
+E:\уп иванов\Otdel_cadrov\Otdel_cadrov\obj\Debug\Otdel_cadrov.Main.resources
+E:\уп иванов\Otdel_cadrov\Otdel_cadrov\obj\Debug\Otdel_cadrov.Passport.resources
+E:\уп иванов\Otdel_cadrov\Otdel_cadrov\obj\Debug\Otdel_cadrov.PassportAE.resources
+E:\уп иванов\Otdel_cadrov\Otdel_cadrov\obj\Debug\Otdel_cadrov.Properties.Resources.resources
+E:\уп иванов\Otdel_cadrov\Otdel_cadrov\obj\Debug\Otdel_cadrov.Work.resources
+E:\уп иванов\Otdel_cadrov\Otdel_cadrov\obj\Debug\Otdel_cadrov.WorkAE.resources
+E:\уп иванов\Otdel_cadrov\Otdel_cadrov\obj\Debug\Otdel_cadrov.csproj.GenerateResource.cache
+E:\уп иванов\Otdel_cadrov\Otdel_cadrov\obj\Debug\Otdel_cadrov.csproj.CoreCompileInputs.cache
+E:\уп иванов\Otdel_cadrov\Otdel_cadrov\obj\Debug\Otdel_cadrov.exe
+E:\уп иванов\Otdel_cadrov\Otdel_cadrov\obj\Debug\Otdel_cadrov.pdb
+G:\уп иванов\Otdel_cadrov\Otdel_cadrov\obj\Debug\Otdel_cadrov.Admin.resources
+G:\уп иванов\Otdel_cadrov\Otdel_cadrov\obj\Debug\Otdel_cadrov.Autorise.resources
+G:\уп иванов\Otdel_cadrov\Otdel_cadrov\obj\Debug\Otdel_cadrov.MainA.resources
+G:\уп иванов\Otdel_cadrov\Otdel_cadrov\obj\Debug\Otdel_cadrov.Users.resources
+G:\уп иванов\Otdel_cadrov\Otdel_cadrov\obj\Debug\Otdel_cadrov.UsersAE.resources
+F:\уп иванов\Otdel_cadrov\Otdel_cadrov\bin\Debug\Otdel_cadrov.exe.config
+F:\уп иванов\Otdel_cadrov\Otdel_cadrov\bin\Debug\Otdel_cadrov.exe
+F:\уп иванов\Otdel_cadrov\Otdel_cadrov\bin\Debug\Otdel_cadrov.pdb
+F:\уп иванов\Otdel_cadrov\Otdel_cadrov\obj\Debug\Otdel_cadrov.csproj.AssemblyReference.cache
+F:\уп иванов\Otdel_cadrov\Otdel_cadrov\obj\Debug\Otdel_cadrov.Admin.resources
+F:\уп иванов\Otdel_cadrov\Otdel_cadrov\obj\Debug\Otdel_cadrov.Autorise.resources
+F:\уп иванов\Otdel_cadrov\Otdel_cadrov\obj\Debug\Otdel_cadrov.Education.resources
+F:\уп иванов\Otdel_cadrov\Otdel_cadrov\obj\Debug\Otdel_cadrov.EducationAE.resources
+F:\уп иванов\Otdel_cadrov\Otdel_cadrov\obj\Debug\Otdel_cadrov.Employees.resources
+F:\уп иванов\Otdel_cadrov\Otdel_cadrov\obj\Debug\Otdel_cadrov.EmployeesAE.resources
+F:\уп иванов\Otdel_cadrov\Otdel_cadrov\obj\Debug\Otdel_cadrov.Main.resources
+F:\уп иванов\Otdel_cadrov\Otdel_cadrov\obj\Debug\Otdel_cadrov.MainA.resources
+F:\уп иванов\Otdel_cadrov\Otdel_cadrov\obj\Debug\Otdel_cadrov.Passport.resources
+F:\уп иванов\Otdel_cadrov\Otdel_cadrov\obj\Debug\Otdel_cadrov.PassportAE.resources
+F:\уп иванов\Otdel_cadrov\Otdel_cadrov\obj\Debug\Otdel_cadrov.Properties.Resources.resources
+F:\уп иванов\Otdel_cadrov\Otdel_cadrov\obj\Debug\Otdel_cadrov.Users.resources
+F:\уп иванов\Otdel_cadrov\Otdel_cadrov\obj\Debug\Otdel_cadrov.UsersAE.resources
+F:\уп иванов\Otdel_cadrov\Otdel_cadrov\obj\Debug\Otdel_cadrov.Work.resources
+F:\уп иванов\Otdel_cadrov\Otdel_cadrov\obj\Debug\Otdel_cadrov.WorkAE.resources
+F:\уп иванов\Otdel_cadrov\Otdel_cadrov\obj\Debug\Otdel_cadrov.csproj.GenerateResource.cache
+F:\уп иванов\Otdel_cadrov\Otdel_cadrov\obj\Debug\Otdel_cadrov.csproj.CoreCompileInputs.cache
+F:\уп иванов\Otdel_cadrov\Otdel_cadrov\obj\Debug\Otdel_cadrov.exe
+F:\уп иванов\Otdel_cadrov\Otdel_cadrov\obj\Debug\Otdel_cadrov.pdb
+F:\уп иванов\проект Старая уп\Otdel_cadrov\Otdel_cadrov\bin\Debug\Otdel_cadrov.exe.config
+F:\уп иванов\проект Старая уп\Otdel_cadrov\Otdel_cadrov\bin\Debug\Otdel_cadrov.exe
+F:\уп иванов\проект Старая уп\Otdel_cadrov\Otdel_cadrov\obj\Debug\Otdel_cadrov.csproj.AssemblyReference.cache
+F:\уп иванов\проект Старая уп\Otdel_cadrov\Otdel_cadrov\obj\Debug\Otdel_cadrov.Admin.resources
+F:\уп иванов\проект Старая уп\Otdel_cadrov\Otdel_cadrov\obj\Debug\Otdel_cadrov.Autorise.resources
+F:\уп иванов\проект Старая уп\Otdel_cadrov\Otdel_cadrov\obj\Debug\Otdel_cadrov.Education.resources
+F:\уп иванов\проект Старая уп\Otdel_cadrov\Otdel_cadrov\obj\Debug\Otdel_cadrov.EducationAE.resources
+F:\уп иванов\проект Старая уп\Otdel_cadrov\Otdel_cadrov\obj\Debug\Otdel_cadrov.Employees.resources
+F:\уп иванов\проект Старая уп\Otdel_cadrov\Otdel_cadrov\obj\Debug\Otdel_cadrov.EmployeesAE.resources
+F:\уп иванов\проект Старая уп\Otdel_cadrov\Otdel_cadrov\obj\Debug\Otdel_cadrov.Main.resources
+F:\уп иванов\проект Старая уп\Otdel_cadrov\Otdel_cadrov\obj\Debug\Otdel_cadrov.MainA.resources
+F:\уп иванов\проект Старая уп\Otdel_cadrov\Otdel_cadrov\obj\Debug\Otdel_cadrov.Passport.resources
+F:\уп иванов\проект Старая уп\Otdel_cadrov\Otdel_cadrov\obj\Debug\Otdel_cadrov.PassportAE.resources
+F:\уп иванов\проект Старая уп\Otdel_cadrov\Otdel_cadrov\obj\Debug\Otdel_cadrov.Properties.Resources.resources
+F:\уп иванов\проект Старая уп\Otdel_cadrov\Otdel_cadrov\obj\Debug\Otdel_cadrov.Users.resources
+F:\уп иванов\проект Старая уп\Otdel_cadrov\Otdel_cadrov\obj\Debug\Otdel_cadrov.UsersAE.resources
+F:\уп иванов\проект Старая уп\Otdel_cadrov\Otdel_cadrov\obj\Debug\Otdel_cadrov.Work.resources
+F:\уп иванов\проект Старая уп\Otdel_cadrov\Otdel_cadrov\obj\Debug\Otdel_cadrov.WorkAE.resources
+F:\уп иванов\проект Старая уп\Otdel_cadrov\Otdel_cadrov\obj\Debug\Otdel_cadrov.csproj.GenerateResource.cache
+F:\уп иванов\проект Старая уп\Otdel_cadrov\Otdel_cadrov\obj\Debug\Otdel_cadrov.csproj.CoreCompileInputs.cache
+F:\уп иванов\проект Старая уп\Otdel_cadrov\Otdel_cadrov\obj\Debug\Otdel_cadrov.exe
+F:\уп иванов\проект Старая уп\Otdel_cadrov\Otdel_cadrov\obj\Debug\Otdel_cadrov.pdb
+F:\уп иванов\проект Старая уп\Otdel_cadrov\Otdel_cadrov\bin\Debug\Otdel_cadrov.pdb
